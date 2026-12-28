@@ -4,6 +4,8 @@ This independent project documents **Country Story (魚農)**, the Facebook farm
 
 **Have a lead?** [Join the discussion](https://github.com/ejssa116/Country-Story-Preservation/discussions/1). A filename, public archive link or dated recollection can help. Please keep private data and proprietary files out of the repository.
 
+[Call for former players · 繁體中文 · Русский · Português · Bahasa Indonesia](docs/call-for-players.md)
+
 ## Start here
 
 | Guide | Contents |
