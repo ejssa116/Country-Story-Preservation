@@ -18,3 +18,17 @@
 The [Flashpoint Lost Requests entry, row 3121](https://docs.google.com/spreadsheets/d/1VZswh2YpTHY6UZ8XJ64UYoL12W9ZA8qdP-KEzMww2HU/edit#gid=1403465904&range=B3121) records a request. It does not establish that the game was recovered.
 
 Indexed searches across CSDN, CNBlogs, Gitee and 51CTO did not yield an attributable SWF or BIN. [CNBlogs on social game architecture](https://www.cnblogs.com/mindsbook/archive/2009/12/14/social_game_arch_and_django_based_solution.html) and [51CTO on the social game market](https://blog.51cto.com/gfdsfd/766184) provide general background. Search coverage excludes unindexed attachments and private repositories.
+
+## Career and conference cross-checks
+
+The [2015 profile](https://www.taiyouxi.cn/index/news/newsdetails/id/2/cid/1.html) attributes this timeline to **Eric**. The suggested identification with Liu Yang remains provisional.
+
+| Period | Profile account | Independent evidence and limits |
+| --- | --- | --- |
+| 2005 to summer 2008 | After graduating from Beijing University of Posts and Telecommunications, Eric spent three years on Java mobile games at Gameloft. The profile names 雷曼 (Rayman), 音乐方块 and Real Football. | No exact edition or matching individual game credit verified. |
+| Summer 2008 onward | Joined Playfish and worked as Country Story lead programmer. | The joining date does not date a specific build. |
+| After Playfish, before September 2013 | Produced games at Happy Elements including Boss Vegas, 巨龙传说 and its reported follow-up 指尖英雄. | [A listing for 巨龙传说 HD](https://m.ali213.net/ios/40934.html) corroborates the studio, but gives no individual producer credit. |
+
+[GDC China 2010](https://www.gdcvault.com/play/1030720/Intuition-vs-Metrics-The-Big) lists Andrew Mo of Playfish China. [Contemporary coverage](https://www.gamedeveloper.com/game-platforms/gdc-china-playfish-on-metrics-vs-intuition) identifies him as Beijing product director and describes examples from Pet Society. No Country Story credit was established.
+
+The [CGDC 2010 program announcement](https://news.17173.com/content/2010-07-01/20100701103738283.shtml) and [ChinaJoy 2011 schedule](https://news.17173.com/content/2011-07-18/20110718085852296.shtml) yielded no direct project credit. These are partial records of the events.
