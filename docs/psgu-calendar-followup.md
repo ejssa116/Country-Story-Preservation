@@ -16,4 +16,4 @@ Review based on descriptions and timestamped transcripts. No frame-by-frame veri
 
 The regular download controls in the archived [SendSpace](https://web.archive.org/web/20100515041537/http://www.sendspace.com/file/xmadsq) and [FreakShare](https://web.archive.org/web/20100516223614/http://freakshare.net:80/files/ws3n6n7l/BinaryReader.air.html) pages used POST forms. Neither HTML page exposed a standalone AIR URL.
 
-All 14 earlier calendar failures were resolved with empty responses. Across 86 URL/year pairs this leaves 84 empty results and two historical AIR landing pages. Another 22 calendar checks for 2011–2012 produced 13 empty results and nine unresolved transport failures. No Farm_2.52.8.swf or original BIN files were recovered.
+All 14 earlier calendar failures were resolved with empty responses. Across 86 URL/year pairs this leaves 84 empty results and two historical AIR landing pages. Another 22 calendar checks for 2011–2012 produced 22 empty results after retrying nine transport failures. No Farm_2.52.8.swf or original BIN files were recovered.
